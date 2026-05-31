@@ -1,0 +1,14 @@
+# Query: BDLSTUDIO.jpg
+# ContextLines: 1
+
+2 results - 2 files
+
+tailwind.config.ts:
+  25  
+  26:         // Orange BDL — extrait du logo BDLSTUDIO.jpg
+  27          brand: {
+
+src\components\layout\Navbar.tsx:
+  50            <Image
+  51:             src="/images/BDLSTUDIO.png"
+  52              alt="BDL Studio"
